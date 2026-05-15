@@ -1,0 +1,9 @@
+venv/
+venv310/
+.env/
+__pycache__/
+*.pyc
+separated/
+output/
+temp_audio.wav
+temp_video.mp4

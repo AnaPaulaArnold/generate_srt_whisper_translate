@@ -1,4 +1,11 @@
+numpy==1.26.4
+moviepy==1.0.3
+opencv-python==4.8.1.78
+torch
+torchaudio
 openai-whisper
-moviepy
-ffmpeg-python
-imageio-ffmpeg
+demucs
+jiwer
+nltk
+srt
+googletrans==4.0.0-rc1
