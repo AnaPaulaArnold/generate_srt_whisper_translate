@@ -63,6 +63,7 @@ def compare(pipeline1_srt, pipeline2_srt, reference_srt):
 
 if __name__ == "__main__":
 
+    ## Change here to the paths of your SRT files
     pipeline1_srt = "output/pipeline1_whisper_translate/garota_de_ipanema.srt"
     pipeline2_srt = (
         "output/pipeline2_whisper_transcribe_google/garota_de_ipanema_translated.srt"
