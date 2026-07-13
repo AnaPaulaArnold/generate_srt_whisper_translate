@@ -32,7 +32,7 @@ def compute_chrf(reference, hypothesis):
     return chrf.sentence_score(hypothesis, [reference]).score
 
 
-def compare(pipeline1_srt, pipeline2_srt, reference_srt, time1, time2):
+def compare(pipeline1_srt, pipeline2_srt, reference_srt):
 
     ref_text = load_srt_text(reference_srt)
     p1_text = load_srt_text(pipeline1_srt)
@@ -59,7 +59,6 @@ def compare(pipeline1_srt, pipeline2_srt, reference_srt, time1, time2):
     print(f"{'BLEU':<20}{bleu1:<15.3f}{bleu2:<15.3f}")
     print(f"{'METEOR':<20}{meteor1:<15.3f}{meteor2:<15.3f}")
     print(f"{'ChrF':<20}{chrf1:<15.3f}{chrf2:<15.3f}")
-    print(f"{'Execution Time (s)':<20}{time1:<15}{time2:<15}")
 
 
 if __name__ == "__main__":
@@ -69,13 +68,5 @@ if __name__ == "__main__":
         "output/pipeline2_whisper_transcribe_google/garota_de_ipanema_translated.srt"
     )
     reference_srt = "reference/garota_ipanema_sub_en.srt"
-    execution_time_pipeline1 = 82
-    execution_time_pipeline2 = 95
 
-    compare(
-        pipeline1_srt,
-        pipeline2_srt,
-        reference_srt,
-        execution_time_pipeline1,
-        execution_time_pipeline2,
-    )
+    compare(pipeline1_srt, pipeline2_srt, reference_srt)
